@@ -107,8 +107,28 @@ Jika Anda membutuhkan lingkungan Go, ikuti [dokumentasi instalasi resmi Go](http
 
 ## Memulai
 
-### Buat token api
-Untuk mendapatkan token silahakn kunjungi [https://app.koyeb.com/settings/api](https://app.koyeb.com/settings/api)
+### Mendapatkan API Token
+
+Untuk menggunakan Koyeb CLI, Anda mungkin memerlukan token API untuk autentikasi. Berikut adalah cara mendapatkannya:
+
+1. **Login ke Dashboard Koyeb:**
+   Buka [dashboard Koyeb](https://app.koyeb.com/settings/api).
+
+2. **Navigasi ke API Tokens:**
+   Pergi ke `Settings` atau `Account` dan temukan bagian `API Tokens`.
+
+3. **Generate Token:**
+   Buat token API baru dengan mengklik tombol `Generate New Token`. Simpan token ini di tempat yang aman.
+
+4. **Konfigurasi Token di Koyeb CLI:**
+   Saat Anda menjalankan `koyeb init`, Anda akan diminta memasukkan token API.
+
+```shell
+koyeb init
+```
+
+Ikuti petunjuk di layar dan masukkan token API Anda saat diminta.
+
 
 ### konfigurasi awal
 jalankan `koyeb init` untuk membuat file konfigurasi baru.
@@ -120,6 +140,9 @@ jalankan `koyeb init` untuk membuat file konfigurasi baru.
 ✗ Enter your api credential: ****************************************************************█
 INFO[0004] Creating new configuration in /Users/kbot/.koyeb.yaml
 ```
+### Konfigurasi Aplikasi
+
+Jika Anda belum mengatur aplikasi Anda di Koyeb, Anda bisa membuat aplikasi baru dengan `koyeb create`. Jika aplikasi sudah ada, Anda bisa menggunakan perintah `koyeb update` untuk memperbarui atau melakukan redeploy.
 
 ### Penggunaan Umum
 
@@ -150,7 +173,7 @@ Flags:
 Use "koyeb [command] --help" for more information about a command.
 ```
 
-# Mengaktifkan Penyelesaian Otomatis Shell
+## Mengaktifkan Penyelesaian Otomatis Shell
 
 `koyeb` mendukung penyelesaian otomatis untuk `bash` dan `zsh`.
 
@@ -189,3 +212,39 @@ koyeb completion zsh > "${fpath[1]}/_koyeb"
 ```
 
 Anda perlu memulai ulang shell untuk setup ini berlaku.
+
+## Menggunakan koyeb CLI
+
+### Redeploy Aplikasi
+
+Untuk melakukan redeploy aplikasi, Anda bisa menggunakan perintah `koyeb service update`. Pastikan Anda berada di direktori yang berisi file konfigurasi yang diperlukan, seperti `Dockerfile` atau file lainnya yang digunakan untuk mendefinisikan aplikasi Anda.
+
+#### Contoh Penggunaan:
+
+1. **Pilih Service yang Akan Diperbarui:**
+   Pertama, Anda perlu mengetahui ID atau nama service yang akan diperbarui. Anda bisa mendapatkan daftar service dengan perintah:
+
+   ```shell
+   koyeb service list
+   ```
+
+2. **Perbarui atau Redeploy Service:**
+   Setelah mengetahui ID atau nama service, gunakan perintah berikut untuk memperbarui atau redeploy service tersebut:
+
+   ```shell
+   koyeb service update <service-id> --from <path-to-your-dockerfile-or-other-source>
+   ```
+
+   Contoh, jika Anda menggunakan Dockerfile:
+
+   ```shell
+   koyeb service update my-service --from .
+   ```
+
+3. **Verifikasi Deployment:**
+   Anda bisa memeriksa status deployment dengan menggunakan perintah berikut:
+
+   ```shell
+   koyeb service status <service-id>
+   ```
+Dengan mengikuti langkah-langkah ini, Anda dapat dengan mudah melakukan redeploy aplikasi Anda menggunakan Koyeb CLI.
