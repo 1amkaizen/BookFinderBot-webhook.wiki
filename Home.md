@@ -173,45 +173,6 @@ Flags:
 Use "koyeb [command] --help" for more information about a command.
 ```
 
-## Mengaktifkan Penyelesaian Otomatis Shell
-
-`koyeb` mendukung penyelesaian otomatis untuk `bash` dan `zsh`.
-
-## Bash
-
-Anda dapat dengan mudah menjalankan `source <(koyeb completion bash)` untuk menambahkan penyelesaian ke sesi Bash Anda saat ini.
-
-Untuk memuat penyelesaian untuk semua sesi, cukup tambahkan skrip penyelesaian otomatis ke folder `bash_completion.d`.
-
-Di Linux:
-
-```shell
-koyeb completion bash > /etc/bash_completion.d/koyeb
-```
-
-Di MacOs:
-
-```shell
-koyeb completion bash > /usr/local/etc/bash_completion.d/koyeb
-```
-
-Anda perlu memulai ulang shell untuk setup ini berlaku.
-
-## Zsh
-
-Jika penyelesaian shell belum diaktifkan di lingkungan Anda, Anda perlu mengaktifkannya. Anda dapat menjalankan perintah berikut sekali:
-
-```shell
-echo "autoload -U compinit; compinit" >> ~/.zshrc
-```
-
-Untuk memuat penyelesaian secara otomatis untuk semua sesi shell Anda, jalankan perintah berikut sekali:
-
-```shell
-koyeb completion zsh > "${fpath[1]}/_koyeb"
-```
-
-Anda perlu memulai ulang shell untuk setup ini berlaku.
 
 ## Menggunakan koyeb CLI
 
