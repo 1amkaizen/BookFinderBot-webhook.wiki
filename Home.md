@@ -54,3 +54,138 @@ WEBHOOK_URL=https://your_webhook_url_here
 2. Kirim pesan kepada bot Anda untuk memastikan bot merespons dengan baik.
 
 Dengan mengikuti langkah-langkah di atas, Anda akan dapat dengan mudah mendeploy aplikasi bot Telegram Anda menggunakan platform Koyeb. Pastikan untuk memeriksa dokumentasi resmi Koyeb untuk informasi lebih lanjut tentang penggunaan platform.
+
+# Instalasi koyeb CLI
+
+## Unduhan dari GitHub
+
+CLI dapat diinstal dari binary yang telah dikompilasi sebelumnya untuk macOS (darwin), Linux, dan Windows.
+
+### MacOS
+
+```shell
+# Dapatkan URL rilis terbaru untuk macOS dari GitHub
+LATEST_RELEASE_URL=$(curl -s https://api.github.com/repos/koyeb/koyeb-cli/releases/latest | grep 'http.*koyeb-cli-darwin-x86_64' | awk '{print $2}' | sed 's|[\"\,]*||g')
+# Instal versi terbaru sebagai /usr/local/bin/koyeb
+curl -sL $LATEST_RELEASE_URL -o /usr/local/bin/koyeb
+chmod +x /usr/local/bin/koyeb
+```
+
+### Linux
+
+```shell
+# Dapatkan URL rilis terbaru untuk Linux dari GitHub
+LATEST_RELEASE_URL=$(curl -s https://api.github.com/repos/koyeb/koyeb-cli/releases/latest | grep 'http.*koyeb-cli-linux-x86_64' | awk '{print $2}' | sed 's|[\"\,]*||g')
+# Instal versi terbaru sebagai /usr/local/bin/koyeb
+curl -sL $LATEST_RELEASE_URL -o /usr/local/bin/koyeb
+chmod +x /usr/local/bin/koyeb
+```
+
+### Windows
+
+Unduh rilis terbaru: [https://github.com/koyeb/koyeb-cli/releases](https://github.com/koyeb/koyeb-cli/releases).
+
+## Instalasi melalui Go
+
+Untuk menginstal binary `koyeb` terbaru dengan Go, cukup jalankan:
+
+```shell
+go get github.com/koyeb/koyeb-cli/cmd/koyeb
+```
+atau
+
+```shel
+go install github.com/koyeb/koyeb-cli/cmd/koyeb
+```
+
+atau 
+
+```shell
+go install github.com/koyeb/koyeb-cli/cmd/koyeb@latest
+```
+Jika Anda membutuhkan lingkungan Go, ikuti [dokumentasi instalasi resmi Go](https://golang.org/doc/install).
+
+## Memulai
+
+### Buat token api
+Untuk mendapatkan token silahakn kunjungi [https://app.koyeb.com/settings/api](https://app.koyeb.com/settings/api)
+
+### konfigurasi awal
+jalankan `koyeb init` untuk membuat file konfigurasi baru.
+
+
+```shell
+➜ koyeb init
+? Do you want to create a new configuration file in(/Users/kbot/.koyeb.yaml)? [y/N]
+✗ Enter your api credential: ****************************************************************█
+INFO[0004] Creating new configuration in /Users/kbot/.koyeb.yaml
+```
+
+### Penggunaan Umum
+
+```shell
+➜ koyeb --help
+Koyeb cli
+
+Usage:
+  koyeb [command]
+
+Available Commands:
+  apps        Apps
+  completion  Generate completion script
+  help        Help about any command
+  login       Login to your Koyeb account
+  secrets     Secrets
+  services    Services
+  version     Get version
+
+Flags:
+  -c, --config string   config file (default is $HOME/.koyeb.yaml)
+  -d, --debug           debug
+  -h, --help            help for koyeb
+  -o, --output string   output format (yaml,json,table)
+      --token string    API token
+      --url string      url of the api (default "https://app.koyeb.com")
+
+Use "koyeb [command] --help" for more information about a command.
+```
+
+# Mengaktifkan Penyelesaian Otomatis Shell
+
+`koyeb` mendukung penyelesaian otomatis untuk `bash` dan `zsh`.
+
+## Bash
+
+Anda dapat dengan mudah menjalankan `source <(koyeb completion bash)` untuk menambahkan penyelesaian ke sesi Bash Anda saat ini.
+
+Untuk memuat penyelesaian untuk semua sesi, cukup tambahkan skrip penyelesaian otomatis ke folder `bash_completion.d`.
+
+Di Linux:
+
+```shell
+koyeb completion bash > /etc/bash_completion.d/koyeb
+```
+
+Di MacOs:
+
+```shell
+koyeb completion bash > /usr/local/etc/bash_completion.d/koyeb
+```
+
+Anda perlu memulai ulang shell untuk setup ini berlaku.
+
+## Zsh
+
+Jika penyelesaian shell belum diaktifkan di lingkungan Anda, Anda perlu mengaktifkannya. Anda dapat menjalankan perintah berikut sekali:
+
+```shell
+echo "autoload -U compinit; compinit" >> ~/.zshrc
+```
+
+Untuk memuat penyelesaian secara otomatis untuk semua sesi shell Anda, jalankan perintah berikut sekali:
+
+```shell
+koyeb completion zsh > "${fpath[1]}/_koyeb"
+```
+
+Anda perlu memulai ulang shell untuk setup ini berlaku.
