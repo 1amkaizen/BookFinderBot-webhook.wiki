@@ -1,5 +1,3 @@
-# Cara Deploy Bot di Koyeb
-
 ## Pendahuluan
 Tutorial ini akan menjelaskan langkah-langkah untuk mendeploy aplikasi bot Telegram menggunakan platform Koyeb. Koyeb adalah platform cloud yang memungkinkan Anda untuk dengan mudah mendeploy dan mengelola aplikasi Anda di infrastruktur cloud. Dengan Koyeb, Anda dapat mengelola aplikasi Anda dengan cepat tanpa perlu menghabiskan banyak waktu untuk konfigurasi infrastruktur.
 
