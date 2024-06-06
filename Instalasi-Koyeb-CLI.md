@@ -1,5 +1,3 @@
-# Instalasi koyeb CLI
-
 ## Unduhan dari GitHub
 
 CLI dapat diinstal dari binary yang telah dikompilasi sebelumnya untuk macOS (darwin), Linux, dan Windows.
