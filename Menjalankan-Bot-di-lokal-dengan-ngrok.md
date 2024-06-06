@@ -1,5 +1,3 @@
-# Cara menjalankan Bot di lokal dengan ngrok
-
 ## 1. Menginstal ngrok
 
 #### Untuk Windows:
