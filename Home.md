@@ -94,6 +94,20 @@ Setelah menjalankan perintah di atas, ngrok akan memberikan URL yang dapat diaks
 	cd BookFinderBot-webhook
 	go run main.go
 	```
+Dan akan terlihat seperti ini jika benar melakukan konfigurasi nya:
+```bash
+INFO[2024-06-06T15:40:19+07:00] Webhook successfully set                     
+
+ ┌───────────────────────────────────────────────────┐ 
+ │                   Fiber v2.52.4                   │ 
+ │               http://127.0.0.1:3000               │ 
+ │       (bound on host 0.0.0.0 and port 3000)       │ 
+ │                                                   │ 
+ │ Handlers ............. 3  Processes ........... 1 │ 
+ │ Prefork ....... Disabled  PID ............. 32151 │ 
+ └───────────────────────────────────────────────────┘ 
+```
+
 
 # Cara Deploy BookFinderBot-Webhook di Koyeb
 
