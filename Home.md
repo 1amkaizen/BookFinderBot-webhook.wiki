@@ -1,38 +1,15 @@
-# Selamat Datang di Wiki BookFinderBot
+# Selamat Datang di BookFinderBot Wiki
 
 Selamat datang di wiki resmi BookFinderBot! Di sini, Anda akan menemukan dokumentasi yang komprehensif tentang cara menggunakan dan berkontribusi pada proyek ini.
 
 ## Daftar Isi
 
-- [Deploy dengan Koyeb](https://github.com/1amkaizen/BookFinderBot-webhook/wiki/Cara-Deploy-Bot-di-Koyeb)
-  - Petunjuk untuk mendeploy bot ini di platform Koyeb.
+### Dokumentasi deploy bot
 
-- [Instalasi Koyeb CLI](https://github.com/1amkaizen/BookFinderBot-webhook/wiki/Instalasi-Koyeb-CLI)
-  - Petunjuk untuk instalasiKoyeb CLI.
-
-- [Deploy dengan railway](https://github.com/1amkaizen/BookFinderBot-webhook/wiki/Deploy-Bot-di-Railway)
-  - Petunjuk untuk mendeploy bot ini di platform railway.
-
-- [Menjalankan Bot dengan Ngrok](https://github.com/1amkaizen/BookFinderBot-webhook/wiki/Menjalankan-Bot-di-lokal-dengan-ngrok)
-  - Petunjuk untuk menjalankan bot menggunakan ngrok untuk keperluan pengujian lokal.
+- [![Koyeb](https://img.shields.io/badge/Koyeb-ffffff?style=for-the-badge&logo=koyeb&logoColor=black)](https://github.com/1amkaizen/BookFinderBot-webhook/wiki/Cara-Deploy-Bot-di-Koyeb)
+- [![Koyeb CLI](https://img.shields.io/badge/Koyeb_CLI-808080?style=for-the-badge&logo=gnu-bash&logoColor=white)](https://github.com/1amkaizen/BookFinderBot-webhook/wiki/Instalasi-Koyeb-CLI)
+- [![Railway](https://img.shields.io/badge/Railway-808080?style=for-the-badge&logo=railway&logoColor=black)](https://github.com/1amkaizen/BookFinderBot-webhook/wiki/Deploy-Bot-di-Railway)
+- [![Ngrok](https://img.shields.io/badge/Ngrok-FF4500?style=for-the-badge&logo=ngrok&logoColor=white)](https://github.com/1amkaizen/BookFinderBot-webhook/wiki/Menjalankan-Bot-di-lokal-dengan-ngrok)
 
 
-- [Kontribusi](https://github.com/1amkaizen/BookFinderBot-webhook/wiki/Kontribusi)
-  - Panduan untuk berkontribusi pada proyek ini, termasuk cara membuat pull request dan melaporkan issue.
-
-- [Lisensi](https://github.com/1amkaizen/BookFinderBot-webhook/wiki/Lisensi)
-  - Informasi mengenai lisensi proyek ini.
-
-## Tautan Penting
-
-- [Repository GitHub](https://github.com/1amkaizen/BookFinderBot-webhook)
-- [Issues](https://github.com/1amkaizen/BookFinderBot-webhook/issues)
-- [Pull Requests](https://github.com/1amkaizen/BookFinderBot-webhook/pulls)
-
-## Kontak
-
-Jika Anda memiliki pertanyaan lebih lanjut, jangan ragu untuk menghubungi kami melalui [Issues](https://github.com/1amkaizen/BookFinderBot-webhook/issues)
-
----
-
-Terima kasih telah menggunakan dan berkontribusi pada BookFinderBot!
+Kami berharap Anda menemukan semua informasi yang Anda butuhkan di sini. Jika Anda memiliki pertanyaan lebih lanjut, jangan ragu untuk membuka [issue](https://github.com/1amkaizen/BookFinderBot-webhook/issues)
